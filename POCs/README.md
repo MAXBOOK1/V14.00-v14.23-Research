@@ -8,15 +8,15 @@ met (`../findings/PROGRESS_AUDIT.md`).
 
 ## How to read these
 
-Every claim carries a grade:
+Every claim carries an evidence grade. This index follows the four-grade convention in
+[`CONTRIBUTING.md`](../CONTRIBUTING.md):
 
 - **[M] measured** - observed on a retail console with a committed raw capture in this repo.
-- **[R] reported** - a collaborator/external result, or an on-device result whose raw capture is not
-  committed here.
 - **[I] inferred** - reasoned from source/decompilation/analysis, not directly observed.
+- **[S] source-derived** - supported by inspection of published source or decompiled source, not by a new on-device measurement.
+- **[R] referenced / reported** - asserted by a collaborator or external source, or observed on-device without a committed raw capture in this repo.
 
-Grades are deliberately conservative: an uncommitted capture is `[R]`, not `[M]`, even where the
-progress audit credits the milestone. Each POC cites in-repo evidence files by exact path.
+Use the grade that describes the evidence actually available. In particular, source inspection alone is [S], not [M]; an on-device result without its raw capture committed here is [R], not [M]. Do not upgrade a claim's grade merely because it appears in multiple documents. See [`findings/RESEARCH_EVIDENCE.md`](../findings/RESEARCH_EVIDENCE.md) for ledger and provenance limits.
 
 ## The POCs
 
@@ -50,5 +50,5 @@ Reproduction by others is the strongest signal, so both confirmations and refuta
 
 ## Methodology
 
-See [METHODOLOGY.md](METHODOLOGY.md): how probes are run on retail hardware, captured, graded, and
-cross-checked, and how dead ends and retractions are handled.
+See [`METHODOLOGY.md`](METHODOLOGY.md): how probes are run on retail hardware, captured, graded, and
+cross-checked.
