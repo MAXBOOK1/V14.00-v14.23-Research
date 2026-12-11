@@ -13,10 +13,15 @@ Every claim carries an evidence grade. This index follows the four-grade convent
 
 - **[M] measured** - observed on a retail console with a committed raw capture in this repo.
 - **[I] inferred** - reasoned from source/decompilation/analysis, not directly observed.
-- **[S] source-derived** - supported by inspection of published source or decompiled source, not by a new on-device measurement.
-- **[R] referenced / reported** - asserted by a collaborator or external source, or observed on-device without a committed raw capture in this repo.
+- **[S] source-derived** - supported by inspection of published source or decompiled source, not by
+  a new on-device measurement.
+- **[R] referenced / reported** - asserted by a collaborator or external source, or observed on-device
+  without a committed raw capture in this repo.
 
-Use the grade that describes the evidence actually available. In particular, source inspection alone is [S], not [M]; an on-device result without its raw capture committed here is [R], not [M]. Do not upgrade a claim's grade merely because it appears in multiple documents. See [`findings/RESEARCH_EVIDENCE.md`](../findings/RESEARCH_EVIDENCE.md) for ledger and provenance limits.
+Use the grade that describes the evidence actually available. In particular, source inspection alone
+is [S], not [M]; an on-device result without its raw capture committed here is [R], not [M]. Do not
+upgrade a claim's grade merely because it appears in multiple documents. See
+[`findings/RESEARCH_EVIDENCE.md`](../findings/RESEARCH_EVIDENCE.md) for ledger and provenance limits.
 
 ## The POCs
 
@@ -51,4 +56,4 @@ Reproduction by others is the strongest signal, so both confirmations and refuta
 ## Methodology
 
 See [`METHODOLOGY.md`](METHODOLOGY.md): how probes are run on retail hardware, captured, graded, and
-cross-checked.
+cross-checked, and how dead ends and retractions are handled.
